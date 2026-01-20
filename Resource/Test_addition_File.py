@@ -12,8 +12,8 @@ def Addition_Func(a, b):
     return c
 print(Addition_Func(1, 2))
 @Decorater_Func
-def Subtraction_Func(f, e):
-    d = f-e
+def Subtraction_Func(s, m):
+    d = s-m
     print("Inside Subtraction Function")
     return d
-print(Subtraction_Func(6, 1))
+print(Subtraction_Func(5, 1))
