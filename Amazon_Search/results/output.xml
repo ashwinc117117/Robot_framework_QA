@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-19T09:44:37.266153" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Amazon Search" source="C:\Users\ashwi\PycharmProjects\PythonProjectRobotFramework\Amazon_Search\Test_Amazon_Search.robot">
+<test id="s1-t1" name="Verify_Loop_List" line="25">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.493841" level="TRACE">Arguments: [ 0 ]</msg>
+<msg time="2026-01-19T09:44:37.493910" level="INFO">0</msg>
+<msg time="2026-01-19T09:44:37.493938" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.493662" elapsed="0.000301"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-01-19T09:44:37.493255" elapsed="0.000755"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.494257" level="TRACE">Arguments: [ 1 ]</msg>
+<msg time="2026-01-19T09:44:37.494291" level="INFO">1</msg>
+<msg time="2026-01-19T09:44:37.494309" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.494137" elapsed="0.000189"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-01-19T09:44:37.494078" elapsed="0.000274"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.494542" level="TRACE">Arguments: [ 2 ]</msg>
+<msg time="2026-01-19T09:44:37.494570" level="INFO">2</msg>
+<msg time="2026-01-19T09:44:37.494587" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.494446" elapsed="0.000157"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-01-19T09:44:37.494403" elapsed="0.000223"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.494806" level="TRACE">Arguments: [ 3 ]</msg>
+<msg time="2026-01-19T09:44:37.494864" level="INFO">3</msg>
+<msg time="2026-01-19T09:44:37.494899" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.494711" elapsed="0.000214"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-01-19T09:44:37.494670" elapsed="0.000289"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.495213" level="TRACE">Arguments: [ 4 ]</msg>
+<msg time="2026-01-19T09:44:37.495248" level="INFO">4</msg>
+<msg time="2026-01-19T09:44:37.495267" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.495079" elapsed="0.000205"/>
+</kw>
+<var name="${i}">4</var>
+<status status="PASS" start="2026-01-19T09:44:37.495022" elapsed="0.000288"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.495498" level="TRACE">Arguments: [ 5 ]</msg>
+<msg time="2026-01-19T09:44:37.495526" level="INFO">5</msg>
+<msg time="2026-01-19T09:44:37.495542" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.495402" elapsed="0.000156"/>
+</kw>
+<var name="${i}">5</var>
+<status status="PASS" start="2026-01-19T09:44:37.495360" elapsed="0.000220"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.495763" level="TRACE">Arguments: [ 6 ]</msg>
+<msg time="2026-01-19T09:44:37.495791" level="INFO">6</msg>
+<msg time="2026-01-19T09:44:37.495807" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.495672" elapsed="0.000150"/>
+</kw>
+<var name="${i}">6</var>
+<status status="PASS" start="2026-01-19T09:44:37.495630" elapsed="0.000214"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.496012" level="TRACE">Arguments: [ 7 ]</msg>
+<msg time="2026-01-19T09:44:37.496038" level="INFO">7</msg>
+<msg time="2026-01-19T09:44:37.496054" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.495925" elapsed="0.000144"/>
+</kw>
+<var name="${i}">7</var>
+<status status="PASS" start="2026-01-19T09:44:37.495886" elapsed="0.000204"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.496257" level="TRACE">Arguments: [ 8 ]</msg>
+<msg time="2026-01-19T09:44:37.496282" level="INFO">8</msg>
+<msg time="2026-01-19T09:44:37.496299" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.496170" elapsed="0.000145"/>
+</kw>
+<var name="${i}">8</var>
+<status status="PASS" start="2026-01-19T09:44:37.496131" elapsed="0.000206"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T09:44:37.496548" level="TRACE">Arguments: [ 9 ]</msg>
+<msg time="2026-01-19T09:44:37.496586" level="INFO">9</msg>
+<msg time="2026-01-19T09:44:37.496604" level="TRACE">Return: None</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T09:44:37.496422" elapsed="0.000199"/>
+</kw>
+<var name="${i}">9</var>
+<status status="PASS" start="2026-01-19T09:44:37.496381" elapsed="0.000267"/>
+</iter>
+<var>${i}</var>
+<value>0</value>
+<value>10</value>
+<status status="PASS" start="2026-01-19T09:44:37.492815" elapsed="0.003896"/>
+</for>
+<tag>Amazon_Loop</tag>
+<status status="PASS" start="2026-01-19T09:44:37.492575" elapsed="0.004303"/>
+</test>
+<status status="PASS" start="2026-01-19T09:44:37.267422" elapsed="0.229817"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Amazon_Loop</stat>
+</tag>
+<suite>
+<stat name="Test Amazon Search" id="s1" pass="1" fail="0" skip="0">Test Amazon Search</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-19T09:44:37.490960" level="ERROR">Error in file 'C:\Users\ashwi\PycharmProjects\PythonProjectRobotFramework\Resource\Commor.resource' on line 3: Replacing variables from setting 'Variables' failed: Variable '${env}' not found.</msg>
+</errors>
+</robot>

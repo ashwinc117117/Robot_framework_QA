@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-19T10:27:44.927699" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Amazon Search" source="C:\Users\ashwi\PycharmProjects\PythonProjectRobotFramework\Amazon_Search\Test_Amazon_Search.robot">
+<test id="s1-t1" name="Verify_Loop_List" line="27">
+<for flavor="IN RANGE">
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.077855" elapsed="0.000032"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.077193" elapsed="0.000747"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.077178" elapsed="0.000792"/>
+</if>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-01-19T10:27:45.077136" elapsed="0.000852"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.078347" elapsed="0.000221"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.078119" elapsed="0.000504"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.078110" elapsed="0.000541"/>
+</if>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-01-19T10:27:45.078082" elapsed="0.000584"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.079551" elapsed="0.000021"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.079254" elapsed="0.000348"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.078781" elapsed="0.000841"/>
+</if>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-01-19T10:27:45.078756" elapsed="0.000880"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.080032" elapsed="0.000022"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.079746" elapsed="0.000336"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.079738" elapsed="0.000365"/>
+</if>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-01-19T10:27:45.079715" elapsed="0.000401"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.080520" elapsed="0.000019"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.080249" elapsed="0.000317"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.080216" elapsed="0.000370"/>
+</if>
+<var name="${i}">4</var>
+<status status="PASS" start="2026-01-19T10:27:45.080193" elapsed="0.000406"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T10:27:45.081125" level="INFO">5</msg>
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.080894" elapsed="0.000271"/>
+</kw>
+<status status="PASS" start="2026-01-19T10:27:45.080702" elapsed="0.000490"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.080694" elapsed="0.000518"/>
+</if>
+<var name="${i}">5</var>
+<status status="PASS" start="2026-01-19T10:27:45.080671" elapsed="0.000552"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.081508" elapsed="0.000019"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.081314" elapsed="0.000237"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.081306" elapsed="0.000265"/>
+</if>
+<var name="${i}">6</var>
+<status status="PASS" start="2026-01-19T10:27:45.081286" elapsed="0.000297"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.081863" elapsed="0.000015"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.081679" elapsed="0.000222"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.081670" elapsed="0.000248"/>
+</if>
+<var name="${i}">7</var>
+<status status="PASS" start="2026-01-19T10:27:45.081648" elapsed="0.000281"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.082199" elapsed="0.000015"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.082024" elapsed="0.000211"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.082017" elapsed="0.000235"/>
+</if>
+<var name="${i}">8</var>
+<status status="PASS" start="2026-01-19T10:27:45.081997" elapsed="0.000266"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${i}== ${5}">
+<kw name="Log" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-01-19T10:27:45.082543" elapsed="0.000016"/>
+</kw>
+<status status="NOT RUN" start="2026-01-19T10:27:45.082355" elapsed="0.000228"/>
+</branch>
+<status status="PASS" start="2026-01-19T10:27:45.082347" elapsed="0.000254"/>
+</if>
+<var name="${i}">9</var>
+<status status="PASS" start="2026-01-19T10:27:45.082327" elapsed="0.000286"/>
+</iter>
+<var>${i}</var>
+<value>0</value>
+<value>10</value>
+<status status="PASS" start="2026-01-19T10:27:45.076939" elapsed="0.005696"/>
+</for>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-19T10:27:45.083120" level="INFO">${a} = 10</msg>
+<var>${a}</var>
+<arg>10</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.082888" elapsed="0.000253"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-19T10:27:45.083475" level="INFO">10</msg>
+<arg>${a}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.083306" elapsed="0.000201"/>
+</kw>
+<kw name="Convert To Boolean" owner="BuiltIn">
+<arg>${a}</arg>
+<doc>Converts the given item to Boolean ``True`` or ``False``.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.083615" elapsed="0.000148"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${a}</arg>
+<arg>10</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.083876" elapsed="0.000153"/>
+</kw>
+<kw name="Generate Random String" owner="String">
+<msg time="2026-01-19T10:27:45.084303" level="INFO">${Random_Num} = xZua</msg>
+<var>${Random_Num}</var>
+<arg>4</arg>
+<doc>Generates a string with a desired ``length`` from the given ``chars``.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.084130" elapsed="0.000191"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-19T10:27:45.084732" level="INFO">${Abc} = 17</msg>
+<var>${Abc}</var>
+<arg>random.randint(0,100)</arg>
+<arg>random</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-19T10:27:45.084439" elapsed="0.000314"/>
+</kw>
+<kw name="Addition Func" owner="Test_addition_File">
+<msg time="2026-01-19T10:27:45.085203" level="INFO">${Total_Sum} = 30</msg>
+<var>${Total_Sum}</var>
+<arg>${10}</arg>
+<arg>${20}</arg>
+<status status="PASS" start="2026-01-19T10:27:45.084884" elapsed="0.000337"/>
+</kw>
+<tag>Amazon_Loop</tag>
+<status status="PASS" start="2026-01-19T10:27:45.076707" elapsed="0.008653"/>
+</test>
+<status status="PASS" start="2026-01-19T10:27:44.928990" elapsed="0.156716"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Amazon_Loop</stat>
+</tag>
+<suite>
+<stat name="Test Amazon Search" id="s1" pass="1" fail="0" skip="0">Test Amazon Search</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
